@@ -103,3 +103,49 @@ for f, qa in FAQS.items():
     open('sitemap.xml','w').write(sm)
     print('FAQ-OK', f)
 print('BLOG-FAQ-DONE')
+
+# PROMO-BEGIN
+
+# g) 推广融合：首页场景 + 批发页对比/买家群 + 新博文
+CARD_STYLE = 'background:#fff;border:1px solid #e7e9f3;border-radius:12px;padding:18px 20px;'
+def card(t, d):
+    return '<div style="'+CARD_STYLE+'"><h3 style="font-size:15px;margin:0 0 6px;">'+t+'</h3><p style="font-size:13.5px;color:#555;margin:0;line-height:1.55;">'+d+'</p></div>'
+USE_CASES = [
+ ('Outdoor & camping','Compress clothing, keep matches and gear dry, pack lighter for the trail.'),
+ ('Travel & packing','Leak-proof toiletries, space-saving compression, document protection.'),
+ ('Liquids &amp; soups','Valve bags take liquids heat-bar sealers can&rsquo;t. Marinate, freeze, pour.'),
+ ('Coffee, tea &amp; aromatics','Block oxygen to protect aroma and shelf life for beans and tea.'),
+ ('Pet food &amp; treats','Keep kibble fresh after opening; pre-portion daily feeds.'),
+ ('Cosmetics &amp; pharmacy','Shield creams, masks and supplements from moisture and oxidation.'),
+]
+use_html = '<section style="padding:64px 0;background:#f5f6fa;"><div class="shell"><p style="letter-spacing:.18em;font-size:12px;font-weight:700;color:#3b4bd8;margin:0 0 8px;">BEYOND FOOD PRESERVATION</p><h2 style="font-size:30px;margin:0 0 8px;">One pump, many shelves</h2><p style="color:#555;max-width:640px;margin:0 0 28px;line-height:1.6;">The PVS02 sells far past the kitchen. Six proven non-food niches give distributors extra shelf space, gifting volume and OEM stories from a single SKU.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;">'+''.join(card(t,d) for t,d in USE_CASES)+'</div></div></section>'
+s = open('index.html').read()
+if 'One pump, many shelves' not in s:
+    s = re.sub(r'<footer', use_html + NL + '<footer', s, count=1)
+    open('index.html','w').write(s); print('USECASES-OK')
+CMP = [('Consumables','Reusable valve bags','Roll refills, cost per seal'),('Retail demo','Cordless, one tap','Countertop unit, warm-up'),('Footprint','195 mm handheld','Desktop appliance'),('Liquids','Yes, valve bags','Difficult, single-use bags')]
+rows = ''.join('<tr><td style="padding:8px 12px;color:#555;border-bottom:1px solid #eee;">'+a+'</td><td style="padding:8px 12px;font-weight:600;border-bottom:1px solid #eee;">'+b+'</td><td style="padding:8px 12px;color:#999;border-bottom:1px solid #eee;">'+c+'</td></tr>' for a,b,c in CMP)
+table = '<table style="border-collapse:collapse;width:100%;font-size:13.5px;"><tr style="text-align:left;color:#999;font-size:12px;"><th style="padding:8px 12px;"></th><th style="padding:8px 12px;">PVS02 valve system</th><th style="padding:8px 12px;">Desktop heat-bar sealer</th></tr>'+rows+'</table>'
+SEGS = ['Kitchenware &amp; homeware chains','Outdoor &amp; camping brands','Pet supplies retailers','Coffee &amp; tea co-branding','Marketplace sellers: Amazon, Ozon, Wildberries','Promotional &amp; gift buyers']
+chips = ''.join('<span style="display:inline-block;background:#eef0fb;color:#2b3aa8;border-radius:999px;padding:6px 14px;font-size:13px;margin:0 6px 8px 0;">'+x+'</span>' for x in SEGS)
+ws_html = '<section style="padding:64px 0;"><div class="shell"><h2 style="font-size:28px;margin:0 0 24px;">Why the PVS02 wins shelf space</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;"><div><h3 style="font-size:16px;margin:0 0 12px;">Against desktop heat-bar sealers</h3>'+table+'</div><div><h3 style="font-size:16px;margin:0 0 12px;">Who resells PVS02</h3><p style="font-size:13.5px;color:#555;line-height:1.6;margin:0 0 12px;">One SKU, many channels — each niche gets its own box and manual through the OEM program.</p>'+chips+'</div></div></div></section>'
+s = open('wholesale.html').read()
+if 'wins shelf space' not in s:
+    s = re.sub(r'<footer', ws_html + NL + '<footer', s, count=1)
+    open('wholesale.html','w').write(s); print('WHOLESALE-OK')
+import os, shutil
+np_src = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'overrides', 'newpost', 'index.html')
+if os.path.exists(np_src):
+    dst = 'blog/vacuum-sealer-uses-beyond-food'
+    os.makedirs(dst, exist_ok=True)
+    shutil.copy(np_src, dst + '/index.html')
+    print('NEWPOST-OK')
+    s = open('blog/index.html').read()
+    if 'uses-beyond-food' not in s:
+        CARD = '<a class="article-link" href="/blog/vacuum-sealer-uses-beyond-food"><time datetime="2026-12-20">DEC 20, 2026</time><div><h3>Vacuum sealer uses beyond food</h3><p>Camping, travel, coffee, pet food, cosmetics — six niches that open new shelf space.</p></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>'
+        s = re.sub(r'<a class="article-link"', CARD + '<a class="article-link"', s, count=1)
+        open('blog/index.html','w').write(s); print('BLOGINDEX-OK')
+    sm = open('sitemap.xml').read()
+    if 'uses-beyond-food' not in sm:
+        sm = sm.replace('</urlset>', '<url><loc>https://go.freshlocksealer.com/blog/vacuum-sealer-uses-beyond-food</loc><lastmod>2026-12-20</lastmod></url></urlset>')
+        open('sitemap.xml','w').write(sm); print('SITEMAP-OK')
