@@ -2,6 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "buildCommand": "bash build.sh",
+  "outputDirectory": "public",
   "redirects": [
     {"source": "/", "has": [{"type": "query", "key": "lang", "value": "ru"}], "destination": "/ru", "permanent": true},
     {"source": "/index_v1.6.1_final.html", "destination": "/", "permanent": true},
