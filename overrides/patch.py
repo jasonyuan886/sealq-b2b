@@ -19,3 +19,13 @@ if 'hreflang' not in s:
     s=s.replace('</head>', ins+'</head>',1)
     open('index.html','w').write(s)
 print('PATCH-OK whatsapp+nav+hreflang')
+# d) 缓存击穿：改过的资源加版本号（7天边缘缓存会挡同URL新文件）
+V='?v=20261220a'
+for f in glob.glob('**/*.html', recursive=True):
+    s2=open(f).read(); o=s2
+    s2=s2.replace('assets/site.css','assets/site.css'+V)
+    s2=s2.replace('images/pvs02-real-front.webp','images/pvs02-real-front.webp'+V)
+    s2=s2.replace('images/pvs02-cutout.webp','images/pvs02-cutout.webp'+V)
+    if s2!=o: open(f,'w').write(s2)
+print('CACHE-BUST-OK')
+
