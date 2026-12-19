@@ -1,8 +1,7 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "buildCommand": "rm -rf public && mkdir -p public && curl -fL --retry 5 --retry-all-errors 'https://www.kimi.com/apiv2-files/sign-obj/kimi-fs%2Ffiles%2Fblob%2Fed6dd91f99b4a046ba9614e3607237e3bf203d4b23009164c40cf57f3c75117e?filename=sealq-site-deploy.zip&sig=pSbggl2wLcyxN_PNlm6Qf08TxGucpSZkWkw33LjtfQE=&t=o' -o /tmp/sealq-site.zip && echo 'ed6dd91f99b4a046ba9614e3607237e3bf203d4b23009164c40cf57f3c75117e  /tmp/sealq-site.zip' | sha256sum -c - && unzip -q /tmp/sealq-site.zip -d public && rm -rf public/api public/.git",
-  "outputDirectory": "public",
+  "buildCommand": "curl -fL --retry 5 --retry-all-errors 'https://www.kimi.com/apiv2-files/sign-obj/kimi-fs%2Ffiles%2Fblob%2Fed6dd91f99b4a046ba9614e3607237e3bf203d4b23009164c40cf57f3c75117e?filename=sealq-site-deploy.zip&sig=pSbggl2wLcyxN_PNlm6Qf08TxGucpSZkWkw33LjtfQE=&t=o' -o /tmp/sealq-site.zip && echo 'ed6dd91f99b4a046ba9614e3607237e3bf203d4b23009164c40cf57f3c75117e  /tmp/sealq-site.zip' | sha256sum -c - && unzip -oq /tmp/sealq-site.zip -d .",
   "redirects": [
     {"source": "/", "has": [{"type": "query", "key": "lang", "value": "ru"}], "destination": "/ru", "permanent": true},
     {"source": "/index_v1.6.1_final.html", "destination": "/", "permanent": true},
