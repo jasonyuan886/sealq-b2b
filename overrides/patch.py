@@ -149,3 +149,39 @@ if os.path.exists(np_src):
     if 'uses-beyond-food' not in sm:
         sm = sm.replace('</urlset>', '<url><loc>https://go.freshlocksealer.com/blog/vacuum-sealer-uses-beyond-food</loc><lastmod>2026-12-20</lastmod></url></urlset>')
         open('sitemap.xml','w').write(sm); print('SITEMAP-OK')
+
+# NEW-ASSETS-BEGIN
+
+# h) 12-20 new assets wiring: v bump, dims fix, gallery + size chart
+for f in glob.glob('**/*.html', recursive=True):
+    s2=open(f).read()
+    if '20261220b' in s2:
+        open(f,'w').write(s2.replace('?v=20261220b','?v=20261220c'))
+def fixdims(s, fname, w, h):
+    pat = r'(<img[^>]*'+re.escape(fname)+r'[^>]*?)\s+width="\d+"\s+height="\d+"'
+    return re.sub(pat, r'\1 width="%d" height="%d"' % (w,h), s)
+for f in glob.glob('**/*.html', recursive=True):
+    s2=open(f).read(); o=s2
+    s2=fixdims(s2,'pvs02-cutout.webp',511,2003)
+    s2=fixdims(s2,'pvs02-real-front.webp',1400,1400)
+    if s2!=o: open(f,'w').write(s2)
+gal = ('<section style="padding:56px 0;"><div class="shell"><h2 style="font-size:26px;margin:0 0 20px;">The system in real life</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;">'
+ '<figure style="margin:0;"><img src="/images/pvs02-kitchen.webp?v=20261220c" alt="PVS02 on a kitchen counter" loading="lazy" decoding="async" style="width:100%;border-radius:12px;"><figcaption style="font-size:13px;color:#777;margin-top:8px;">On the counter — compact enough for any kitchen display</figcaption></figure>'
+ '<figure style="margin:0;"><img src="/images/pvs02-studio.webp?v=20261220c" alt="PVS02 studio product shot with reflection" loading="lazy" decoding="async" style="width:100%;border-radius:12px;"><figcaption style="font-size:13px;color:#777;margin-top:8px;">Diamond-cut body with chrome cap — retail-ready finish</figcaption></figure>'
+ '<figure style="margin:0;"><img src="/images/mason-jar-system.webp?v=20261220c" alt="Vacuum pump with mason jar lids on jars of strawberries" loading="lazy" decoding="async" style="width:100%;border-radius:12px;"><figcaption style="font-size:13px;color:#777;margin-top:8px;">Works with matching mason-jar lids for pantry storage</figcaption></figure>'
+ '</div></div></section>')
+f='products/pvs02-handheld-vacuum-sealer/index.html'
+if os.path.exists(f):
+    s=open(f).read()
+    if 'pvs02-kitchen' not in s:
+        s=re.sub(r'<footer', gal+NL+'<footer', s, count=1); open(f,'w').write(s); print('GALLERY-OK')
+size = ('<section style="padding:56px 0;background:#f5f6fa;"><div class="shell"><h2 style="font-size:26px;margin:0 0 8px;">Bag sizes, measured</h2><p style="color:#555;margin:0 0 20px;font-size:14px;">Outer and usable dimensions for the three standard sizes. Custom sizes and printing from 1,000 pieces.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;">'
+ '<img src="/images/bag-size-s.webp?v=20261220c" alt="Small valve bag dimensions: outer 21.0 x 21.5 cm, usable 19.8 x 17.8 cm" loading="lazy" decoding="async" style="width:100%;border-radius:12px;background:#fff;">'
+ '<img src="/images/bag-size-m.webp?v=20261220c" alt="Medium valve bag dimensions: outer 27.5 x 25.5 cm, usable 24.7 x 23.8 cm" loading="lazy" decoding="async" style="width:100%;border-radius:12px;background:#fff;">'
+ '<img src="/images/bag-size-l.webp?v=20261220c" alt="Large valve bag dimensions: outer 33.4 x 29.5 cm, usable 30.5 x 28 cm" loading="lazy" decoding="async" style="width:100%;border-radius:12px;background:#fff;">'
+ '</div></div></section>')
+f='products/valve-vacuum-sealer-bags/index.html'
+if os.path.exists(f):
+    s=open(f).read()
+    if 'bag-size-s' not in s:
+        s=re.sub(r'<footer', size+NL+'<footer', s, count=1); open(f,'w').write(s); print('SIZECHART-OK')
