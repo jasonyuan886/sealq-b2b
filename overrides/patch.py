@@ -220,3 +220,17 @@ s=open(f).read()
 o=s
 s=s.replace('Works with matching mason-jar lids for pantry storage','Proprietary 86/70&nbsp;mm mason-jar lids — a reusable consumable customers come back for')
 if s!=o: open(f,'w').write(s); print('MASON-CAPTION-OK')
+
+# DEMO-VIDEO-BEGIN
+
+# j) demo video section (products page)
+vid = ('<section style="padding:56px 0;"><div class="shell" style="text-align:center;"><h2 style="font-size:26px;margin:0 0 8px;">Watch it work</h2>'
+ '<p style="color:#555;margin:0 0 20px;font-size:14px;">Real unit, real bag — the display climbs toward -60&nbsp;kPa as the bag tightens around the food.</p>'
+ '<video src="/videos/demo-pvs02.mp4?v=20261220d" poster="/images/demo-poster.jpg?v=20261220d" autoplay muted loop playsinline controls preload="metadata" style="width:100%;max-width:400px;border-radius:14px;box-shadow:0 12px 32px rgba(20,30,80,.18);"></video>'
+ '</div></section>')
+f='products/pvs02-handheld-vacuum-sealer/index.html'
+if os.path.exists(f):
+    s=open(f).read()
+    if 'demo-pvs02.mp4' not in s:
+        s=re.sub(r'<footer', vid+NL+'<footer', s, count=1)
+        open(f,'w').write(s); print('VIDEO-OK')

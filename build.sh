@@ -9,3 +9,6 @@ python3 -m zipfile -e /tmp/sealq-site.zip public
 rm -rf public/api public/.git
 cp -f overrides/images/*.webp public/images/
 python3 overrides/patch.py
+cp -f overrides/images/demo-poster.jpg public/images/ 2>/dev/null || true
+mkdir -p public/videos
+cp -f overrides/videos/*.mp4 public/videos/
