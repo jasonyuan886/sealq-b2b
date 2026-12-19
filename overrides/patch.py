@@ -185,3 +185,38 @@ if os.path.exists(f):
     s=open(f).read()
     if 'bag-size-s' not in s:
         s=re.sub(r'<footer', size+NL+'<footer', s, count=1); open(f,'w').write(s); print('SIZECHART-OK')
+
+# TRUE-SELLING-POINTS-BEGIN
+
+# i) 真卖点口径（来自项目历史会话）+ 透明 cutout 缓存刷新
+for f in glob.glob('**/*.html', recursive=True):
+    s2=open(f).read()
+    if '20261220c' in s2:
+        open(f,'w').write(s2.replace('?v=20261220c','?v=20261220d'))
+CARD2 = 'background:#fff;border:1px solid #e7e9f3;border-radius:12px;padding:20px;'
+def fcard(t, d):
+    return '<div style="'+CARD2+'"><h3 style="font-size:15px;margin:0 0 6px;">'+t+'</h3><p style="font-size:13.5px;color:#555;margin:0;line-height:1.55;">'+d+'</p></div>'
+FEATS = [
+ ('Seals juicy food, safely','An absorbent sponge tip and a drain tube route liquid away from the motor — the pump body never touches juice. Shrimp, fresh meat and marinades go straight into the bag.'),
+ ('Three containers, one pump','Universal valve bags, mason jars with proprietary 86/70&nbsp;mm lids, and vacuum canisters. One SKU covers the whole kitchen.'),
+ ('Quiet and relentless','Under 60&nbsp;dB, 80-100 seals per USB-C charge, 210&nbsp;g in the hand — built for countertop demos and daily use.'),
+]
+FRESH = [('Meat','10-14 days'),('Seafood','8-10 days'),('Fresh produce','14-20 days'),('Nuts &amp; dry goods','6-12 months')]
+frows = ''.join('<tr><td style="padding:8px 12px;color:#555;border-bottom:1px solid #eee;">'+a+'</td><td style="padding:8px 12px;font-weight:600;border-bottom:1px solid #eee;">'+b+'</td></tr>' for a,b in FRESH)
+ftable = '<table style="border-collapse:collapse;width:100%;font-size:13.5px;margin-top:4px;"><tr style="text-align:left;color:#999;font-size:12px;"><th style="padding:8px 12px;">In a vacuum bag</th><th style="padding:8px 12px;">vs traditional storage</th></tr>'+frows+'</table>'
+sec = ('<section style="padding:64px 0;"><div class="shell"><p style="letter-spacing:.18em;font-size:12px;font-weight:700;color:#3b4bd8;margin:0 0 8px;">ENGINEERED FOR REAL FOOD</p>'
+ '<h2 style="font-size:30px;margin:0 0 8px;">Juicy food is the whole point</h2>'
+ '<p style="color:#555;max-width:680px;margin:0 0 28px;line-height:1.6;">Most handheld pumps choke on wet food. The PVS02 is built around it — that is the demo your buyers will remember.</p>'
+ '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:32px;">'+''.join(fcard(t,d) for t,d in FEATS)+'</div>'
+ '<h3 style="font-size:16px;margin:0 0 10px;">How long food stays fresh</h3>'+ftable+'</div></section>')
+f='index.html'
+s=open(f).read()
+if 'Juicy food is the whole point' not in s:
+    s=re.sub(r'<footer', sec+NL+'<footer', s, count=1)
+    open(f,'w').write(s); print('FEATURES-OK')
+# 画廊 caption 升级
+f='products/pvs02-handheld-vacuum-sealer/index.html'
+s=open(f).read()
+o=s
+s=s.replace('Works with matching mason-jar lids for pantry storage','Proprietary 86/70&nbsp;mm mason-jar lids — a reusable consumable customers come back for')
+if s!=o: open(f,'w').write(s); print('MASON-CAPTION-OK')
