@@ -234,3 +234,17 @@ if os.path.exists(f):
     if 'demo-pvs02.mp4' not in s:
         s=re.sub(r'<footer', vid+NL+'<footer', s, count=1)
         open(f,'w').write(s); print('VIDEO-OK')
+
+# INDEXNOW-BEGIN
+
+# k) robots sitemap line + IndexNow key file
+NL = chr(10)
+KEY = "e482acbb55a0d7d3"
+f = 'robots.txt'
+if os.path.exists(f):
+    s = open(f).read()
+    if 'Sitemap:' not in s:
+        open(f,'w').write(s + NL + 'Sitemap: https://go.freshlocksealer.com/sitemap.xml' + NL)
+        print('ROBOTS-SITEMAP-OK')
+open(KEY + '.txt','w').write(KEY)
+print('INDEXNOW-KEY-OK')
