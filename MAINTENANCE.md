@@ -91,3 +91,16 @@ Baseline after Round 2: homepage performance 65; FCP 2.2 s, LCP 3.8 s (LCP eleme
 - Self-hosted the Google Fonts (Figtree, Fraunces, IBM Plex Mono; 17 WOFF2, 286,624 bytes, SIL OFL) under site/fonts/; the rewritten @font-face CSS is appended to site/assets/site.css. Removed the render-blocking onts.googleapis.com stylesheet and preconnects from all 17 HTML pages. No external font dependency remains. CSS query bumped to ?v=20261226c.
 - Result of the final self-hosted variant (single Lighthouse mobile run on the local static copy): performance **80** (from 65), FCP 2.0 s, LCP 2.0 s (from 3.8 s), CLS 0, accessibility 100, best-practices 100, SEO 100. Repeat lab runs vary by several points in TBT; treat single scores as directional.
 - Tested a preload for the 2 main font files: FCP/LCP 1.2 s but TBT rose in that run (score 75). Kept the no-preload version (80) for now; re-test before adding.
+
+
+## 2026-12-26 Round 4 — SEO / GEO / blog acquisition
+
+- New guides (both 2026-12-26, 6 FAQs, BlogPosting/Breadcrumb/FAQPage schema, Quick-answer box, 3 related links, CTA):
+  - /blog/handheld-vacuum-sealer-vs-heat-bar-sealer — format comparison for distributors (~1,500 words incl. FAQ).
+  - /blog/vacuum-sealing-wet-food-handheld-pump — wet-food demo around the sponge tip + drain tube (~1,330 words incl. FAQ).
+- Updated blog surfaces: blog index cards + CollectionPage ItemList (9 posts), homepage latest-3 cards, related-reading links from valve guide / buying guide / beyond-food / embossed guide, log/posts.json (9 entries), sitemap.xml (16 URLs), llms.txt (+2 posts, llms-full/RSS links).
+- GEO assets: added /llms-full.txt (84.5k chars, main text extracted from 14 public pages), /blog/feed.xml RSS 2.0 (9 items) + autodiscovery link on all 19 HTML pages + visible RSS link on blog index; robots.txt now lists current AI search/citation crawlers (OAI-SearchBot, Perplexity-User, Claude-User, Claude-SearchBot, Applebot-Extended, meta-externalagent, etc.) while /api/ stays disallowed.
+- Product pages: added 6-question visible Buyer FAQ + matching FAQPage JSON-LD on PVS02 and valve bags (facts reused from existing published spec); added internal links to new guides through existing sections.
+- Assets: copied legacy detail photos detail_sponge.webp, detail_drain.webp, detail_cup.webp into site/images/; added .key-takeaways style; removed empty <noscript> tags; CSS query bumped to ?v=20261226d.
+- SEO/GEO strategy and content backlog recorded in SEO_GEO_PLAYBOOK.md.
+- QA: verify_site.py 19 HTML pages 0 error/0 warning; sitemap 16 URLs; axe 0 violations on all 16 sitemap pages; RSS parsed 9 items; FAQ visible/schema matches on both new posts and both product pages; headless Chrome desktop 1440 + mobile 390 renders with no horizontal overflow and 0 JS errors.

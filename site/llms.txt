@@ -2,6 +2,9 @@
 
 > SealQ is a Shenzhen manufacturer of the PVS02 handheld vacuum sealer and reusable valve vacuum bags, supplying distributors, retailers and private-label brands. Wholesale, OEM and ODM.
 
+> Companion full-text knowledge file for retrieval: https://go.freshlocksealer.com/llms-full.txt
+> Blog RSS feed: https://go.freshlocksealer.com/blog/feed.xml
+
 ## Company
 - Brand: SealQ™
 - Parent: QILI Electronics (七力电子) / Shenzhen QILI Technology Co., Ltd. (深圳市七力科技有限公司)
@@ -59,6 +62,8 @@
 - Russian home page: https://go.freshlocksealer.com/ru
 
 ## Blog articles
+- [Handheld vacuum sealer vs heat-bar sealer: which should you stock?](https://go.freshlocksealer.com/blog/handheld-vacuum-sealer-vs-heat-bar-sealer) — closures, consumables, use cases, MOQ and sample checks.
+- [Vacuum sealing wet food: how the PVS02 handles the juicy demo](https://go.freshlocksealer.com/blog/vacuum-sealing-wet-food-handheld-pump) — sponge tip, drain tube, juicy foods and a demo checklist for distributors.
 - [Valve vacuum sealer bags wholesale: what to specify before you order](https://go.freshlocksealer.com/blog/valve-vacuum-sealer-bags-wholesale-guide) — how valve bags work, film and sizes, valve compatibility, MOQ and a sample checklist.
 - [Vacuum sealer uses beyond food: 6 retail niches](https://go.freshlocksealer.com/blog/vacuum-sealer-uses-beyond-food) — camping, travel, liquids, coffee/tea, pet food, cosmetics.
 - [Handheld vacuum sealer wholesale buying guide](https://go.freshlocksealer.com/blog/handheld-vacuum-sealer-wholesale-buying-guide) — specifications, MOQ, compliance documents, OEM terms and supplier checks.
