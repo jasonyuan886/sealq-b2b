@@ -36,7 +36,7 @@
   - Small: outer 21.0 × 21.5 cm; usable 19.8 × 17.8 cm
   - Medium: outer 27.5 × 25.5 cm; usable 24.7 × 23.8 cm
   - Large: outer 33.4 × 29.5 cm; usable 30.5 × 28 cm
-- Standard MOQ: 3,000 pieces per size. Custom sizes and printing from 1,000 pieces, scope confirmed on quotation.
+- Standard MOQ: 6,000 pieces per size. Custom sizes, printing and packaging are subject to a project-specific MOQ; discuss requirements with SealQ before quotation.
 - Designed for the PVS02 and compatible handheld vacuum pumps. Test valve fit with the intended pump before bulk ordering.
 - Food-contact documents available on request for the applicable bag specification and destination market.
 - Freezing, heating and sous-vide suitability depends on the confirmed bag specification. Do not carry a temperature claim from one film to another.
@@ -44,7 +44,7 @@
 ## Wholesale, OEM and ODM
 - Starter sets: from 500 sealer-and-bag sets
 - Bare sealers: from 1,000 units
-- Valve bags: from 3,000 pieces per size
+- Valve bags: from 6,000 pieces per size
 - OEM / ODM: scoped by project. Logo application, body color, retail box, inserts, language-specific manuals and coordinated valve-bag assortments. Deeper hardware changes and new tooling are assessed separately.
 - Samples: sample units available; sample lead time is typically about 7 days.
 - Production: typically 15–30 days after sample approval and deposit, depending on quantity and customization.

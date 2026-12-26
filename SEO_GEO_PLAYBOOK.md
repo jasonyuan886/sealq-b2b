@@ -71,7 +71,7 @@ as a lead-acquisition channel. Operational edit/deploy steps live in
 - Key facts are repeated consistently across product pages, FAQ, llms files and
   posts (PVS02: −60 kPa, 1200 mAh, 80–100 cycles/charge, 210 g, <60 dB,
   USB-C ~2 h, auto-off 120 s; bags: PA/PE 90 microns, measured S/M/L,
-  3,000 pcs/size; starter sets from 500).
+  6,000 pcs/size; custom sizes/printing/packaging are subject to a project-specific MOQ and detailed discussion; starter sets from 500).
 - IndexNow: after publish, submit the 16 sitemap URLs with the key file
   `/e482acbb55a0d7d3.txt` (HTTP 200 on 2026-12-26).
 
@@ -119,3 +119,11 @@ Verified on 2026-12-26 after Round 4 build (before push, local QA):
 - Leads: source, landing page, product/quantity/country from the contact form.
 - Keep facts in one place: update `llms.txt`, `llms-full.txt`, product schema,
   FAQ and sitemap `lastmod` together with any spec change.
+
+
+## 6. Corrected commercial facts (owner confirmation, 2026-12-26)
+
+- **Valve bag MOQ = 6,000 pieces per size** for standard stock bags.
+- **Custom sizes, printing and packaging: do not publish a fixed MOQ.** The minimum depends on the project and must be discussed with the buyer in detail; say “subject to a project-specific MOQ, confirmed with our team”.
+- Keep these corrections mirrored across visible copy, FAQPage schema, Product schema Standard MOQ, llms.txt, llms-full.txt and posts.json.
+- Historical generic industry ranges in the July articles (e.g. 1,000–3,000 unit sealer orders or 5,000+ printed boxes) are market commentary, not SealQ's valve-bag MOQ. Do not quote them as SealQ terms.

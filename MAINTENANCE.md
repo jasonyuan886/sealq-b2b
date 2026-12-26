@@ -104,3 +104,12 @@ Baseline after Round 2: homepage performance 65; FCP 2.2 s, LCP 3.8 s (LCP eleme
 - Assets: copied legacy detail photos detail_sponge.webp, detail_drain.webp, detail_cup.webp into site/images/; added .key-takeaways style; removed empty <noscript> tags; CSS query bumped to ?v=20261226d.
 - SEO/GEO strategy and content backlog recorded in SEO_GEO_PLAYBOOK.md.
 - QA: verify_site.py 19 HTML pages 0 error/0 warning; sitemap 16 URLs; axe 0 violations on all 16 sitemap pages; RSS parsed 9 items; FAQ visible/schema matches on both new posts and both product pages; headless Chrome desktop 1440 + mobile 390 renders with no horizontal overflow and 0 JS errors.
+
+
+## 2026-12-26 Round 5 — owner MOQ correction
+
+- Owner correction: **valve bag MOQ = 6,000 pieces per size** for standard stock bags. Custom sizes, printing and packaging have their own MOQ and must be discussed in detail (no published fixed number).
+- Replaced all SealQ 3,000 pcs/size claims in HTML, FAQPage schema, Product schema, llms.txt and regenerated llms-full.txt (visible FAQ text and schema still match 100%).
+- Product page copy now says “Custom sizes, printing and packaging have their own MOQ and are discussed in detail with our team.”; valve guide body/FAQ and home/wholesale/OEM/RU/compare pages all aligned.
+- Removed the old “custom printing from 1,000 pieces” claim and the old embossed-guide generic MOQ tier list; that section now explains MOQ is project-specific and must be quoted separately.
+- Kept 500 starter sets / 1,000 bare sealers unchanged (owner only corrected valve bag MOQ and custom/printing quantities). Old generic 1,000–3,000 unit statements remain as market commentary, not SealQ terms.
