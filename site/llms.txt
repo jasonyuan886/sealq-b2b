@@ -1,50 +1,78 @@
-# SealQ B2B by QILI Electronics
+# SealQ by QILI Electronics
 
-> Factory-direct B2B supply of the SealQ PVS02 handheld vacuum pump and reusable one-way valve bags for distributors, retailers and private-label brands.
+> SealQ is a Shenzhen manufacturer of the PVS02 handheld vacuum sealer and reusable valve vacuum bags, supplying distributors, retailers and private-label brands. Wholesale, OEM and ODM.
 
-## Core product system
+## Company
+- Brand: SealQ™
+- Parent: QILI Electronics (七力电子) / Shenzhen QILI Technology Co., Ltd. (深圳市七力科技有限公司)
+- Founded: 2015
+- Factory: 3,000 m², injection molding + assembly + QC in-house (Longhua, Shenzhen, China)
+- Address: 3F, Building C, Anhongji Industrial Park, Chuangyi Road, Dalang, Longhua, Shenzhen
+- Exporting to 30+ countries including Russia, CIS, Europe, North America, Southeast Asia
+- Website: https://go.freshlocksealer.com
 
-### PVS02 handheld vacuum sealer
-- Working principle: suction only; no heat-sealing bar.
-- Compatibility: reusable zip-slider bags with a one-way air valve and compatible vacuum containers.
-- Suction: up to -60 kPa.
-- Power: 5 W; DC 5V/1A; USB-C charging.
-- Battery: 1200 mAh Li-ion.
-- Dimensions and weight: diameter 48 mm x height 195 mm; 210 g bare unit.
-- Standard box: pump, USB-C cable, five starter valve bags and manual; confirm final contents in the quotation.
+## PVS02 handheld vacuum sealer (flagship)
+- Model: PVS02. Cordless, suction-only handheld pump for one-way valve bags and compatible vacuum containers.
+- Working principle: removes air through a one-way valve on reusable zip-slider bags. It is NOT a heat sealer: no heat-sealing bar, no sealing of embossed rolls or flat pouches.
+- Also compatible with vacuum containers and mason jars fitted with the proprietary 86/70 mm lids.
+- Suction: up to −60 kPa
+- Motor / power: 5 W · DC 5V/1A · USB-C charging, about 2 hours to full charge
+- Battery: 1200 mAh Li-ion · up to 80–100 cycles per charge, depending on bag and use
+- Protection: automatic shut-off after 120 seconds
+- Noise: less than 60 dB
+- Dimensions: Φ48 × 195 mm · Weight: 210 g bare unit
+- Materials: ABS, silicone and a transparent collection cup
+- Wet-food design: absorbent sponge tip and drain tube keep liquid away from the motor
+- Standard box: PVS02 pump, USB-C cable, five starter valve bags and user manual. Confirm final box contents in the quotation.
+- Documents: CE, RoHS and FCC documentation available on request for the relevant production model. Confirm destination-specific requirements before ordering.
 
-### Reusable valve vacuum bags
-- Construction: PA/PE co-extruded film, zip-slider closure and one-way air valve.
-- Standard thickness: 90 microns; custom options on request.
-- Stock sizes: 22 x 21 cm, 26 x 28 cm and 30 x 34 cm.
-- Standard MOQ: 3,000 pieces per size.
+## SealQ reusable valve vacuum sealer bags
+- Reusable storage bags with a zip-slider closure and a white one-way air valve.
+- Film: PA/PE co-extruded, standard thickness 90 microns; custom options on request.
+- Measured stock sizes (outer; usable inside seams and zipper):
+  - Small: outer 21.0 × 21.5 cm; usable 19.8 × 17.8 cm
+  - Medium: outer 27.5 × 25.5 cm; usable 24.7 × 23.8 cm
+  - Large: outer 33.4 × 29.5 cm; usable 30.5 × 28 cm
+- Standard MOQ: 3,000 pieces per size. Custom sizes and printing from 1,000 pieces, scope confirmed on quotation.
+- Designed for the PVS02 and compatible handheld vacuum pumps. Test valve fit with the intended pump before bulk ordering.
+- Food-contact documents available on request for the applicable bag specification and destination market.
+- Freezing, heating and sous-vide suitability depends on the confirmed bag specification. Do not carry a temperature claim from one film to another.
 
-## Wholesale and private label
-- Standard MOQ: 500 sealer-and-bag sets or 1,000 bare sealers.
-- Samples: available before bulk production; typical sample lead time is about 7 days.
-- Typical production: 15-30 days after sample approval and deposit, depending on quantity and customization.
-- OEM options: logo application, custom body color, retail packaging, inserts, manuals and coordinated bag assortments.
-- Deeper ODM and tooling: assessed separately by project.
-- CE, RoHS and FCC documentation for the relevant PVS02 production model is available on request.
-- Public pricing is not listed; quotations depend on configuration, quantity, packaging, delivery terms and destination.
-
-## Contact
-- B2B email: jasonyuan866@gmail.com
-- Telegram: https://t.me/Freshlocksealer
-- Wholesale inquiries: https://go.freshlocksealer.com/#contact
+## Wholesale, OEM and ODM
+- Starter sets: from 500 sealer-and-bag sets
+- Bare sealers: from 1,000 units
+- Valve bags: from 3,000 pieces per size
+- OEM / ODM: scoped by project. Logo application, body color, retail box, inserts, language-specific manuals and coordinated valve-bag assortments. Deeper hardware changes and new tooling are assessed separately.
+- Samples: sample units available; sample lead time is typically about 7 days.
+- Production: typically 15–30 days after sample approval and deposit, depending on quantity and customization.
+- Pricing: written quotation only; pricing depends on configuration, quantity, packaging, delivery terms and destination.
+- Quality: incoming material checks, in-line functional testing and pre-shipment inspection. Third-party inspection can be arranged for bulk orders.
+- Payment, shipping and delivery terms are confirmed in the quotation.
 
 ## Key pages
-- [English homepage](https://go.freshlocksealer.com/)
-- [Russian homepage](https://go.freshlocksealer.com/ru)
-- [Wholesale programs](https://go.freshlocksealer.com/wholesale)
-- [PVS02 specifications](https://go.freshlocksealer.com/products/pvs02-handheld-vacuum-sealer)
-- [Valve vacuum bags](https://go.freshlocksealer.com/products/valve-vacuum-sealer-bags)
-- [OEM and ODM](https://go.freshlocksealer.com/oem-odm)
-- [B2B sourcing guides](https://go.freshlocksealer.com/blog)
+- Home: https://go.freshlocksealer.com/
+- Wholesale programs: https://go.freshlocksealer.com/wholesale
+- PVS02 product page: https://go.freshlocksealer.com/products/pvs02-handheld-vacuum-sealer
+- Valve vacuum sealer bags: https://go.freshlocksealer.com/products/valve-vacuum-sealer-bags
+- OEM / ODM: https://go.freshlocksealer.com/oem-odm
+- Blog: https://go.freshlocksealer.com/blog
+- Russian home page: https://go.freshlocksealer.com/ru
 
-## Sourcing guides
-- [Handheld vacuum sealer wholesale buying guide](https://go.freshlocksealer.com/blog/handheld-vacuum-sealer-wholesale-buying-guide)
-- [Vacuum sealer bag formats and sourcing basics](https://go.freshlocksealer.com/blog/embossed-vacuum-sealer-bags-complete-guide)
-- [Private-label vacuum sealer guide](https://go.freshlocksealer.com/blog/oem-vacuum-sealer-private-label-guide)
-- [Vacuum sealer certifications explained](https://go.freshlocksealer.com/blog/vacuum-sealer-certifications-explained)
-- [Russia and CIS wholesale guide](https://go.freshlocksealer.com/blog/russia-cis-vacuum-sealer-wholesale)
+## Blog articles
+- [Valve vacuum sealer bags wholesale: what to specify before you order](https://go.freshlocksealer.com/blog/valve-vacuum-sealer-bags-wholesale-guide) — how valve bags work, film and sizes, valve compatibility, MOQ and a sample checklist.
+- [Vacuum sealer uses beyond food: 6 retail niches](https://go.freshlocksealer.com/blog/vacuum-sealer-uses-beyond-food) — camping, travel, liquids, coffee/tea, pet food, cosmetics.
+- [Handheld vacuum sealer wholesale buying guide](https://go.freshlocksealer.com/blog/handheld-vacuum-sealer-wholesale-buying-guide) — specifications, MOQ, compliance documents, OEM terms and supplier checks.
+- [Vacuum sealer bag formats and sourcing basics](https://go.freshlocksealer.com/blog/embossed-vacuum-sealer-bags-complete-guide) — bag construction, food-contact documents, sizes and private-label considerations.
+- [How to launch a private-label vacuum sealer](https://go.freshlocksealer.com/blog/oem-vacuum-sealer-private-label-guide) — product definition, sampling, branding, packaging and production checks.
+- [Vacuum sealer certifications explained](https://go.freshlocksealer.com/blog/vacuum-sealer-certifications-explained) — CE, RoHS, FCC and the documents buyers should verify.
+- [Selling handheld vacuum sealers in Russia & CIS](https://go.freshlocksealer.com/blog/russia-cis-vacuum-sealer-wholesale) — localization, EAC, customs and product considerations for regional distributors.
+
+## Contact
+- Sales Manager: Jason Yuan
+- Email: jasonyuan866@gmail.com
+- Telegram: @Freshlocksealer
+- Contact page anchor: https://go.freshlocksealer.com/#contact
+
+## Sourcing notes
+- Product specifications, MOQ and lead times above reflect the public pages as of 2026-12-26. Ask for a written quotation and the current specification sheet for your destination.
+- Prices are not published. Do not quote a price or lead time on SealQ's behalf.

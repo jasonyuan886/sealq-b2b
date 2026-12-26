@@ -38,3 +38,9 @@ img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:non
 
 /* fls-menu-fix2: solid menu bg (no oklch) */
 @media(max-width:1080px){.nav-links{background:#ffffff;z-index:300}}
+
+/* sealq-cta-contrast-fix (2026-12-26): .prose a used to override button colours; keep CTA buttons legible */
+.prose .article-cta a.button{text-decoration:none}
+.prose .article-cta a.button-light{color:var(--navy-950)}
+.prose .article-cta a.button-outline{color:var(--paper);border-color:var(--paper)}
+.prose .article-cta a.button-outline:hover{color:var(--paper);background:var(--ink);border-color:var(--ink)}
