@@ -72,3 +72,12 @@ deployment is portable.
 - Image performance: added intrinsic width/height + async decoding on all local images, recompressed 8 large WebPs (total ≈323 KB saved; all max 1200 px), and cache-busted image URLs with `?v=20261226a`.
 - New article: `site/blog/valve-vacuum-sealer-bags-wholesale-guide/index.html` (≈1,590 words, 6 FAQs, product tables, 3 related posts, CTA) and new cards on blog index + homepage.
 - Security headers: added `Strict-Transport-Security`, `X-Frame-Options: SAMEORIGIN`, and `/videos/*` caching to `vercel.json`.
+
+## 2026-12-26 Round 2 — accessibility audit (axe-core 4.10.2, all 14 sitemap pages)
+
+- Baseline axe run: 23 violations across 14 pages — 92 contrast nodes plus empty table header (wholesale), heading-order (blog) and 7 complementary-landmark issues (related-reading asides inside main).
+- Contrast: darkened --muted from #667d94 to #4f6578 (≥4.9:1 on the light-blue hero and ≥5.9:1 on paper); replaced low-contrast inline #999/#777 text colors in home, wholesale and PVS02 pages with #5b6472.
+- Added a visible Feature header + scope=col to the wholesale comparison table header cells.
+- Added a visually-hidden <h2>All sourcing guides</h2> before the blog card list (fixes h1→h3 heading-order jump; card styling unchanged).
+- Converted <aside class=related-reading> to <div class=related-reading> in all 7 posts to avoid a complementary landmark nested inside <main>.
+- Re-ran axe on all 14 sitemap pages: **0 violations**. CSS query bumped to ?v=20261226b.

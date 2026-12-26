@@ -4,7 +4,7 @@
   --blue-700:oklch(36% .19 268);--blue-600:oklch(45% .20 268);--blue-100:oklch(93% .035 265);
   --gray-50:oklch(97% .005 270);--gray-100:oklch(94% .012 265);--gray-300:oklch(84% .025 260);--gray-500:oklch(58% .045 250);
   --paper:oklch(99% .003 95);--white:oklch(100% 0 0);--success:oklch(54% .13 155);--error:oklch(52% .18 25);
-  --bg:var(--paper);--surface:var(--gray-50);--surface-blue:var(--blue-100);--ink:var(--navy-900);--muted:var(--gray-500);
+  --bg:var(--paper);--surface:var(--gray-50);--surface-blue:var(--blue-100);--ink:var(--navy-900);--muted:#4f6578;
   --brand:var(--blue-700);--brand-hover:var(--blue-600);--dark:var(--navy-950);--line:var(--gray-300);
   --button-bg:var(--brand);--button-text:var(--white);--button-radius:999px;--content:1280px;--reading:680px;
   --font-body:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
@@ -44,3 +44,6 @@ img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:non
 .prose .article-cta a.button-light{color:var(--navy-950)}
 .prose .article-cta a.button-outline{color:var(--paper);border-color:var(--paper)}
 .prose .article-cta a.button-outline:hover{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+
+/* round2 a11y: visually hidden heading for the article list + consistent focus styling */
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
