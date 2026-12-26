@@ -81,3 +81,13 @@ deployment is portable.
 - Added a visually-hidden <h2>All sourcing guides</h2> before the blog card list (fixes h1→h3 heading-order jump; card styling unchanged).
 - Converted <aside class=related-reading> to <div class=related-reading> in all 7 posts to avoid a complementary landmark nested inside <main>.
 - Re-ran axe on all 14 sitemap pages: **0 violations**. CSS query bumped to ?v=20261226b.
+
+## 2026-12-26 Round 3 — performance (Lighthouse mobile lab, local)
+
+Baseline after Round 2: homepage performance 65; FCP 2.2 s, LCP 3.8 s (LCP element H1 blocked by .reveal opacity animation), TBT 710 ms; new article performance 97 / accessibility 100 / SEO 100 / best-practices 100.
+
+- Removed .reveal from the above-the-fold hero blocks only (homepage hero-copy-inner, the two page-hero wrappers on blog index, OEM, PVS02, valve bags and wholesale pages). Below-the-fold reveal animations remain. H1 is now visible at first paint and no longer waits for JS IntersectionObserver + transition.
+- Fixed the hero preload query: index/RU preloaded pvs02-cutout.webp?v=20261220d while the <img> used ?v=20261226a, downloading the same 39 KB image twice. Preload now matches the img URL. Also corrected stale query strings in the PVS02 JSON-LD image list.
+- Self-hosted the Google Fonts (Figtree, Fraunces, IBM Plex Mono; 17 WOFF2, 286,624 bytes, SIL OFL) under site/fonts/; the rewritten @font-face CSS is appended to site/assets/site.css. Removed the render-blocking onts.googleapis.com stylesheet and preconnects from all 17 HTML pages. No external font dependency remains. CSS query bumped to ?v=20261226c.
+- Result of the final self-hosted variant (single Lighthouse mobile run on the local static copy): performance **80** (from 65), FCP 2.0 s, LCP 2.0 s (from 3.8 s), CLS 0, accessibility 100, best-practices 100, SEO 100. Repeat lab runs vary by several points in TBT; treat single scores as directional.
+- Tested a preload for the 2 main font files: FCP/LCP 1.2 s but TBT rose in that run (score 75). Kept the no-preload version (80) for now; re-test before adding.
