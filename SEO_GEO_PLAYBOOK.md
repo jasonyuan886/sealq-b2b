@@ -197,7 +197,7 @@ Verified on 2026-12-26 after Round 4 build (before push, local QA):
 
 | Date | Working slug | Buyer question |
 |---|---|---|
-| 12-27 | `vacuum-sealer-moq-explained` | What is the MOQ for a SealQ vacuum sealer and valve bags? (500 sets / 1,000 bare / 6,000 per bag size; custom is project-specific) |
+| 12-27 ✅ | `vacuum-sealer-moq-explained` | What is the MOQ for a SealQ vacuum sealer and valve bags? (500 sets / 1,000 bare / 6,000 per bag size; custom is project-specific) |
 | 12-28 | `private-label-vacuum-sealer-cost-drivers` | What drives the cost of a private-label vacuum sealer? (no price numbers) |
 | 12-29 | `can-you-vacuum-seal-liquids-soups-marinades` | Can a handheld vacuum sealer handle liquids, soups and marinades? |
 | 12-30 | `mason-jar-vacuum-sealing-86mm-70mm-lids` | How do 86/70 mm mason-jar vacuum lids work in a B2B kit? |
@@ -230,3 +230,6 @@ Re-evaluate the priority list when GSC query data becomes available.
 - DemandGen Report — B2B buyers / GenAI study summary (2026-12-17): https://www.demandgenreport.com/industry-news/news-brief/new-global-study-reveals-b2b-marketers-must-now-win-over-two-audiences-humans-and-machines/55738/
 - 6sense — 2026 B2B Buyer Experience Report: https://6sense.com/blog/9-findings-2026-b2b-buyer-experience-report
 
+### Publishing ledger
+
+- 2026-12-27 — `vacuum-sealer-moq-explained` — published live; daily GEO run 1. Core question: MOQ for PVS02 starter sets, bare pumps, stock valve bags and custom projects.

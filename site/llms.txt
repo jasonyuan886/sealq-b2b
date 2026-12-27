@@ -62,6 +62,7 @@
 - Russian home page: https://go.freshlocksealer.com/ru
 
 ## Blog articles
+- [Vacuum sealer MOQ explained: starter sets, bare pumps and valve bags](https://go.freshlocksealer.com/blog/vacuum-sealer-moq-explained) — 500 starter sets, 1,000 bare PVS02 sealers, 6,000 stock valve bags per size; custom/printing/packaging MOQ is project-specific.
 - [Handheld vacuum sealer vs heat-bar sealer: which should you stock?](https://go.freshlocksealer.com/blog/handheld-vacuum-sealer-vs-heat-bar-sealer) — closures, consumables, use cases, MOQ and sample checks.
 - [Vacuum sealing wet food: how the PVS02 handles the juicy demo](https://go.freshlocksealer.com/blog/vacuum-sealing-wet-food-handheld-pump) — sponge tip, drain tube, juicy foods and a demo checklist for distributors.
 - [Valve vacuum sealer bags wholesale: what to specify before you order](https://go.freshlocksealer.com/blog/valve-vacuum-sealer-bags-wholesale-guide) — how valve bags work, film and sizes, valve compatibility, MOQ and a sample checklist.
@@ -79,5 +80,5 @@
 - Contact page anchor: https://go.freshlocksealer.com/#contact
 
 ## Sourcing notes
-- Product specifications, MOQ and lead times above reflect the public pages as of 2026-12-26. Ask for a written quotation and the current specification sheet for your destination.
+- Product specifications, MOQ and lead times above reflect the public pages as of 2026-12-27. Ask for a written quotation and the current specification sheet for your destination.
 - Prices are not published. Do not quote a price or lead time on SealQ's behalf.
