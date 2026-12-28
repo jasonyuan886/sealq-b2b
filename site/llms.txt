@@ -62,6 +62,7 @@
 - Russian home page: https://go.freshlocksealer.com/ru
 
 ## Blog articles
+- [Can you vacuum seal liquids, soups and marinades with a handheld pump?](https://go.freshlocksealer.com/blog/can-you-vacuum-seal-liquids-soups-marinades) — PVS02 sponge tip and drain tube handle juicy food and marinades; not a liquid pump; soup uses a container.
 - [Private-label vacuum sealer cost: what actually moves your quote](https://go.freshlocksealer.com/blog/private-label-vacuum-sealer-cost-drivers) — configuration, quantity, branding, packaging, bag program, documentation and delivery terms; no public price list.
 - [Vacuum sealer MOQ explained: starter sets, bare pumps and valve bags](https://go.freshlocksealer.com/blog/vacuum-sealer-moq-explained) — 500 starter sets, 1,000 bare PVS02 sealers, 6,000 stock valve bags per size; custom/printing/packaging MOQ is project-specific.
 - [Handheld vacuum sealer vs heat-bar sealer: which should you stock?](https://go.freshlocksealer.com/blog/handheld-vacuum-sealer-vs-heat-bar-sealer) — closures, consumables, use cases, MOQ and sample checks.
@@ -81,5 +82,5 @@
 - Contact page anchor: https://go.freshlocksealer.com/#contact
 
 ## Sourcing notes
-- Product specifications, MOQ and lead times above reflect the public pages as of 2026-12-27. Ask for a written quotation and the current specification sheet for your destination.
+- Product specifications, MOQ and lead times above reflect the public pages as of 2026-12-28. Ask for a written quotation and the current specification sheet for your destination.
 - Prices are not published. Do not quote a price or lead time on SealQ's behalf.
