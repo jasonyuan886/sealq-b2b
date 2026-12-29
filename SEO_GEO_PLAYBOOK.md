@@ -200,7 +200,7 @@ Verified on 2026-12-26 after Round 4 build (before push, local QA):
 | 12-27 ✅ | `vacuum-sealer-moq-explained` | What is the MOQ for a SealQ vacuum sealer and valve bags? (500 sets / 1,000 bare / 6,000 per bag size; custom is project-specific) |
 | 12-28 ✅ (提前 2026-12-27 发) | `private-label-vacuum-sealer-cost-drivers` | What drives the cost of a private-label vacuum sealer? (no price numbers) |
 | 12-29 ✅ (2026-12-28 发) | `can-you-vacuum-seal-liquids-soups-marinades` | Can a handheld vacuum sealer handle liquids, soups and marinades? |
-| 12-30 | `mason-jar-vacuum-sealing-86mm-70mm-lids` | How do 86/70 mm mason-jar vacuum lids work in a B2B kit? |
+| 12-30 ✅ (2026-12-29 发) | `mason-jar-vacuum-sealing-86mm-70mm-lids` | How do 86/70 mm mason-jar vacuum lids work in a B2B kit? |
 | 12-31 | `pvs02-specs-explained` | What do −60 kPa, 1200 mAh and 80–100 cycles mean for buyers? |
 | 01-01 | `how-to-verify-vacuum-sealer-supplier` | How do I verify a vacuum sealer supplier before my first order? |
 | 01-02 | `handheld-vs-chamber-vacuum-sealer-small-deli` | Handheld, chamber or heat-bar: what fits a small deli or meal-prep business? |
@@ -235,3 +235,4 @@ Re-evaluate the priority list when GSC query data becomes available.
 - 2026-12-27 — `vacuum-sealer-moq-explained` — published live; daily GEO run 1. Core question: MOQ for PVS02 starter sets, bare pumps, stock valve bags and custom projects.
 - 2026-12-27 — `private-label-vacuum-sealer-cost-drivers` — published early (calendar 12-28); daily GEO run 2. Core question: what moves a private-label vacuum sealer quote.
 - 2026-12-28 — can-you-vacuum-seal-liquids-soups-marinades — published (calendar 12-29 early); scheduled daily GEO run. Core question: can the PVS02 handle liquids, soups and marinades.
+- 2026-12-29 — mason-jar-vacuum-sealing-86mm-70mm-lids — published (calendar 12-30 early); scheduled daily GEO run. Core question: how 86/70 mm mason jar lids fit a B2B kit.

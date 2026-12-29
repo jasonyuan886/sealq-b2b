@@ -97,6 +97,10 @@ Build a retail-ready pump-and-bags program with your logo, packaging, inserts an
 
 Practical guides for importers, distributors and private-label buyers.
 
+### Mason jar vacuum sealing: 86/70 mm lids for B2B kits
+
+Jar fit, kit configuration, sample checks and the limits wholesale buyers should clarify.
+
 ### Can you vacuum seal liquids, soups and marinades?
 
 What the PVS02 sponge tip and drain tube can do — and what it should not pump.
@@ -104,10 +108,6 @@ What the PVS02 sponge tip and drain tube can do — and what it should not pump.
 ### Private-label vacuum sealer cost drivers
 
 Configuration, quantity, branding, packaging, bag program and delivery: what moves the quote.
-
-### Vacuum sealer MOQ explained
-
-Starter sets, bare pumps and valve bags: which starting quantities apply before you request a quote.
 
 ## Details worth confirming first.
 
@@ -548,6 +548,156 @@ Include your target quantity, market, logo and packaging requirements. We will c
 Your project details are used only to evaluate and answer this inquiry.
 
 ==============================================================================
+## PAGE: Mason Jar Vacuum Sealing: 86/70 mm Lids for B2B Kits | SealQ
+URL: https://go.freshlocksealer.com/blog/mason-jar-vacuum-sealing-86mm-70mm-lids
+Type: article
+Summary: How 86/70 mm mason jar vacuum lids fit the PVS02 system: jar sizing, B2B kit building, sample checks and clear limits for wholesale buyers.
+
+# Mason jar vacuum sealing: how 86/70 mm lids fit a B2B kit
+
+A mason jar is already a reusable container that many households own. Adding a vacuum lid turns it into part of the SealQ pump system, next to reusable valve bags and compatible canisters. That makes mason-jar lids a practical accessory for distributors building a full storage assortment rather than selling a single bag size.
+
+This guide explains what the 86/70 mm lids do, how to fit them into a wholesale or private-label kit, what to test on a sample and which claims to avoid.
+
+Quick answer: The SealQ PVS02 works with compatible mason jars fitted with proprietary 86/70 mm lids. The lids turn a mason jar into a vacuum container in the same pump system as reusable valve bags and canisters. For a B2B kit, confirm jar fit, lid stock, manual language and sample performance before ordering.
+
+Mason jar vacuum lids add a reusable container format to the PVS02 pump system.
+
+## What is a mason-jar vacuum lid?
+
+A vacuum lid replaces the ordinary lid on a mason jar. It is made to work with the pump: air is drawn from the jar’s headspace through the lid, and the jar stays closed with the vacuum inside. The jar itself becomes the container; the pump is only needed when it is time to evacuate the air again.
+
+The PVS02 is a suction-only handheld pump and is not a heat sealer. With a compatible mason jar, it is used for vacuum storage — not for heat processing, pressure canning or making a jar shelf-stable.
+
+## What do the 86 and 70 mm sizes mean?
+
+The SealQ system lists proprietary 86/70 mm mason-jar lids: the numbers refer to the two lid formats offered. Always match the lid to the actual jar rather than relying on a casual “regular” or “wide-mouth” label. Jar makers can vary in thread and finish, so measure and test.
+
+| Lid format | What to check on the jar | Sample test |
+
+| 86 mm | Jar mouth and thread match the lid; lid sits flat; the pump nozzle can reach the valve | Fit the actual jar and run a vacuum check with the PVS02 |
+
+| 70 mm | Jar mouth and thread match the lid; lid sits flat; the pump nozzle can reach the valve | Fit the actual jar and run a vacuum check with the PVS02 |
+
+| Other jars | Do not assume a fit from the word “mason jar” | Confirm with the actual jar and lid before selling a kit |
+
+## How does the PVS02 work with a mason jar?
+
+- Confirm the jar is clean, dry and compatible with the 86 mm or 70 mm lid.
+
+- Fit the lid as instructed in the manual.
+
+- Seat the PVS02 nozzle on the lid’s valve and run the pump. The display climbs toward −60 kPa as the jar evacuates.
+
+- Remove the pump and check that the lid holds. If it does not hold, recheck the lid fit and consult the manual.
+
+The pump can serve reusable valve bags, compatible vacuum canisters and mason jars with the proprietary 86/70 mm lids. That is the “three containers, one pump” idea: one handheld unit can cross-sell several reusable formats. It is not a claim that every third-party jar or lid is compatible.
+
+## Why include mason-jar lids in a wholesale or private-label kit?
+
+- Uses what the customer already owns. Many kitchens already have mason jars; a lid lets the PVS02 work with a container already on the shelf.
+
+- Makes the range easier to explain. One pump, three container formats: valve bags, compatible jars and vacuum canisters.
+
+- Supports replenishment and accessories. Bags remain the consumable side; lids can be offered as an add-on for customers who want to store food in glass.
+
+- Fits a starter kit. A kit can pair the PVS02 with stock valve bags and the requested lid size, then be packaged as a complete storage system.
+
+Ask for the exact lid MOQ, kit configuration and available language options in the quotation. SealQ’s published standard MOQs cover starter sets, bare sealers and stock valve bags; lid quantities for your project should be confirmed separately with our team. See our MOQ guide for those standard starting points.
+
+## How should a distributor plan a mason-jar kit?
+
+- Start with the pump. Choose the PVS02 and a stock valve-bag program as the base of the kit.
+
+- Pick the lid size for your market. Single-size (86 or 70 mm) or a mix of both, based on the jars your customers use. Confirm stock and packaging with sales.
+
+- Set the kit contents. Decide how many lids, bags and which manual language belong in the box. Ask for the exact configuration in the quotation.
+
+- Plan the manual and packaging. Include clear fit instructions and the two lid sizes. Custom packaging and manuals are scoped through the OEM/ODM program .
+
+- Test before launch. Run the actual jar and lid with the actual pump; use the sample to verify fit and to train staff.
+
+If you need a pump-and-bag starter kit first, see the wholesale programs and the valve-bag sourcing guide .
+
+## What should you confirm with a supplier before buying?
+
+- Actual jar fit. Try the 86 mm and 70 mm lids on the jar brands sold in your market; inspect thread, width and lid depth.
+
+- Evacuation check. Pull a vacuum on an actual filled jar with the intended PVS02 and confirm the lid holds after the pump is removed.
+
+- Lid specification and documentation. Ask for the lid material and the applicable food-contact documents for your destination market.
+
+- Quantities and packaging. Confirm lid MOQ, kit contents, packaging and manual languages in the written quotation.
+
+- Cleaning and care. Follow the instruction manual for cleaning and storing the lids; confirm the care steps that will appear in your market’s language.
+
+- Clear claims. Confirm the manual and retail copy do not imply universal jar fit, heat processing or shelf-stable canning.
+
+## What does a mason-jar vacuum lid not do?
+
+- It is not a heat-processing or canning method. Vacuum storage does not make perishable food shelf-stable; refrigerate or freeze as appropriate.
+
+- It is not a universal fit. Compatibility depends on the actual jar and the correct 86/70 mm lid. Test first.
+
+- It does not make the PVS02 a liquid pump. For soups or free-flowing liquids, follow the manual and use a container intended for that use. See our guide to liquids, soups and marinades .
+
+- It does not change the bag rules. Valve bags are reusable zip-slider bags; embossed heat-seal rolls and flat pouches are not compatible with the PVS02.
+
+## How should a retailer demonstrate the system?
+
+- Show the actual PVS02, the matching lid and the actual jar your customer can buy.
+
+- Explain the two lid formats and how to match them to the jar.
+
+- Fit the lid, attach the nozzle and run the pump until the jar is evacuated.
+
+- Remove the pump and confirm the lid holds. Invite the customer to check it.
+
+- Show how the same pump works with a valve bag and a compatible canister.
+
+- Finish with care instructions, the limits of vacuum storage and the relevant product manual.
+
+Need specifications? See the PVS02 product page for suction, battery and full unit details, and ask our team for a sample through the wholesale page .
+
+### Related reading
+
+- Vacuum sealing wet food: how the PVS02 handles the juicy demo
+
+- Can you vacuum seal liquids, soups and marinades with a handheld pump?
+
+- Vacuum sealer MOQ explained: starter sets, bare pumps and valve bags
+
+### Ask about mason-jar lids and kit configuration
+
+Tell us the jar format, quantity, bag mix and destination. We will confirm the scope in writing.
+
+## Frequently Asked Questions
+
+**Q:** What do the 86 and 70 numbers mean on SealQ mason jar lids?
+
+The numbers refer to the two mason-jar lid formats offered by SealQ: 86 mm and 70 mm. The lid must match the actual jar. Measure the jar and test the fit with the PVS02 before ordering a kit.
+
+**Q:** Are all mason jars compatible with the PVS02?
+
+No. The PVS02 works with compatible mason jars fitted with the proprietary 86/70 mm lids. Confirm the jar mouth and thread and test the actual jar before ordering or selling a kit.
+
+**Q:** How does the pump create a vacuum in a mason jar?
+
+Fit the compatible lid as described in the manual, seat the PVS02 nozzle on the lid valve and run the pump until the jar is evacuated. Remove the pump and check that the lid holds the vacuum.
+
+**Q:** Can I use mason jars for soup or liquids with the PVS02?
+
+The PVS02 is not a liquid pump. For soup, stock or other free-flowing liquids, follow the manual and choose a compatible container intended for that use; do not present mason jars as a way to pump liquids.
+
+**Q:** Are mason jar lids included in every PVS02 box?
+
+The published standard PVS02 box contains the pump, USB-C cable, five starter valve bags and a user manual. Mason jar lids are an accessory; confirm the lid or kit add-on in your quotation.
+
+**Q:** What should I confirm about lid MOQ and pricing?
+
+SealQ’s published standard MOQs cover sealer-and-bag starter sets, bare PVS02 sealers and stock valve bags. Lid quantities, kit configuration and pricing are confirmed with our team in the written quotation.
+
+==============================================================================
 ## PAGE: Can You Vacuum Seal Liquids, Soup and Marinades? | SealQ
 URL: https://go.freshlocksealer.com/blog/can-you-vacuum-seal-liquids-soups-marinades
 Type: article
@@ -658,6 +808,8 @@ The PVS02 is built for juicy food and marinades, using an absorbent sponge tip a
 - Valve vacuum sealer bags wholesale: what to specify before you order
 
 - Handheld vacuum sealer vs heat-bar sealer: which should you stock?
+
+- Mason jar vacuum sealing: how 86/70 mm lids fit a B2B kit
 
 ### Request the PVS02 specifications and a sample
 
@@ -1231,6 +1383,8 @@ The public specification is the starting point. Ask our team for a sample throug
 
 - Can you vacuum seal liquids, soups and marinades with a handheld pump?
 
+- Mason jar vacuum sealing: how 86/70 mm lids fit a B2B kit
+
 ### Put the juicy-food demo in front of buyers
 
 Review the PVS02 wet-food design, request a sample or ask for a wholesale quotation.
@@ -1498,6 +1652,8 @@ Creams, sheet masks, supplements and powders all degrade with moisture and air. 
 - Handheld vacuum sealer vs heat-bar sealer
 
 - Can you vacuum seal liquids, soups and marinades with a handheld pump?
+
+- Mason jar vacuum sealing: how 86/70 mm lids fit a B2B kit
 
 ### Source the PVS02 and matching valve bags
 
