@@ -97,6 +97,10 @@ Build a retail-ready pump-and-bags program with your logo, packaging, inserts an
 
 Practical guides for importers, distributors and private-label buyers.
 
+### How to verify a vacuum sealer supplier
+
+Specification, samples, documents, factory checks and terms to confirm before your first order.
+
 ### PVS02 specs explained
 
 What −60 kPa, 1200 mAh, 80–100 cycles, under 60 dB and 210 g mean for buyers.
@@ -104,10 +108,6 @@ What −60 kPa, 1200 mAh, 80–100 cycles, under 60 dB and 210 g mean for buyers
 ### Mason jar vacuum sealing: 86/70 mm lids for B2B kits
 
 Jar fit, kit configuration, sample checks and the limits wholesale buyers should clarify.
-
-### Can you vacuum seal liquids, soups and marinades?
-
-What the PVS02 sponge tip and drain tube can do — and what it should not pump.
 
 ## Details worth confirming first.
 
@@ -548,6 +548,178 @@ Include your target quantity, market, logo and packaging requirements. We will c
 Your project details are used only to evaluate and answer this inquiry.
 
 ==============================================================================
+## PAGE: How to Verify a Vacuum Sealer Supplier: B2B Guide | SealQ
+URL: https://go.freshlocksealer.com/blog/how-to-verify-vacuum-sealer-supplier
+Type: article
+Summary: Practical B2B checklist to verify a vacuum sealer supplier: specs, samples, documents, factory checks, written quote and pre-shipment inspection.
+
+# How to verify a vacuum sealer supplier before your first order
+
+Choosing a vacuum sealer supplier is not a price comparison alone. A first order has to arrive as the product you approved, with the right accessories, documents and packaging. A practical verification process gives you evidence before you commit — and it starts before the deposit.
+
+This checklist is written for importers, distributors and private-label buyers. It covers the product specification, samples, documents, factory checks and commercial terms to confirm in writing.
+
+Quick answer: To verify a SealQ vacuum sealer supplier before your first order, request the exact PVS02 specification, sample units, a written quotation with MOQ, and CE, RoHS and FCC documentation for the production model. Test the pump with the valve bags you plan to sell, confirm lead time and arrange pre-shipment inspection. For SealQ, standard sample lead time is about 7 days and production is typically 15–30 days after approval and deposit.
+
+Verify the actual PVS02 production model with a sample, its specification sheet and the documents for your destination.
+
+## What should you define before contacting a supplier?
+
+Start with a written requirement. A supplier cannot verify what you have not specified. Include:
+
+- Product format: a handheld suction-only valve pump, a sealer-and-bag starter set, a valve-bag program or an OEM/ODM project.
+
+- Model and contents: exact unit, accessories, box contents and manual language.
+
+- Bag format: compatible reusable valve bags, size mix and whether you need custom size or printing.
+
+- Quantity: target volume and destination; for bags, the quantities per size.
+
+- Delivery terms, timeline and destination market: these affect both the quotation and the documentation you need.
+
+SealQ’s public starting points are 500 sealer-and-bag starter sets, 1,000 bare PVS02 sealers and 6,000 standard stock valve bags per size. Custom sizes, printing and packaging require a project-specific MOQ and must be discussed in detail; our MOQ guide explains the standard programs.
+
+## How should you test a vacuum sealer sample?
+
+- Check the model and appearance. Confirm the unit matches the quotation and photos: finish, controls, display, collection cup and accessories.
+
+- Check the published ratings. For the PVS02: suction up to −60 kPa, 5 W, 1200 mAh Li-ion, about 2 hours to full USB-C charge, up to 80–100 cycles per charge depending on bag and use, automatic shut-off at 120 seconds, under 60 dB, Φ48 × 195 mm and 210 g bare unit. Our PVS02 specs guide explains how to test them.
+
+- Use the actual bag format. The PVS02 is suction-only: it works with compatible one-way valve bags and containers, not embossed heat-seal rolls or flat pouches. Test the valve bags you plan to sell.
+
+- Check valve fit and the seal. Seat the nozzle on the valve, pull a vacuum and observe how the bag holds. A bag that looks compatible but leaks at the valve is not ready.
+
+- Check the box and manual. The standard PVS02 box contains the pump, USB-C cable, five starter valve bags and a user manual. Confirm final contents for your order in the quotation.
+
+- Confirm the bag specification. SealQ standard valve bags use PA/PE co-extruded film at a standard 90 microns, in three measured sizes: S 21.0×21.5 cm (19.8×17.8 usable), M 27.5×25.5 cm (24.7×23.8 usable), L 33.4×29.5 cm (30.5×28 usable).
+
+Standard sample lead time is about 7 days. Sample cost and timing for a specific configuration are confirmed in the quotation.
+
+## Which documents should you ask a supplier for?
+
+- The exact model specification sheet. It should identify the model, ratings, dimensions, box contents and materials — not a generic catalogue page.
+
+- Electrical compliance documents. For the PVS02, CE, RoHS and FCC documentation is available on request for the relevant production model. Ask for the documents that match the exact model and your destination market.
+
+- Food-contact documents. For the valve bags, ask for documents for the applicable bag specification and the film you will actually receive.
+
+- Test or inspection records. Ask what tests are performed and what records come with the shipment. Confirm any destination-specific testing requirement before ordering.
+
+Do not rely on a certificate that names a different model or a different material. The document should identify the product and scope you are buying. If a claim is not documented, treat it as unconfirmed until the supplier provides the evidence in writing.
+
+## What should you check about the factory and quality process?
+
+Ask how the product is made and inspected, not only where it is located. SealQ’s published quality process has three stages: incoming material checks, in-line functional testing and pre-shipment inspection. Third-party inspection can be arranged for bulk orders.
+
+On a first order, ask for:
+
+- the production site and the name of the legal supplier on the quotation;
+
+- who makes the pump and who makes the valve bags, and how they are matched;
+
+- the agreed inspection plan, sample size and who signs off the result;
+
+- what happens if the goods do not match the approved sample or specification.
+
+Use photos, measurements and the sealed approval sample as your reference. During production, compare the actual goods with those documents rather than with a memory of the first conversation.
+
+## What commercial terms should be in writing?
+
+- Price and what it includes. SealQ does not publish a price list; pricing depends on configuration, quantity, packaging, delivery terms and destination. Ask for a written quotation.
+
+- MOQ and quantity per line. Confirm quantities per model and per bag size; do not average across sizes.
+
+- Customization scope. Logo, body colour, retail box, inserts, manuals, bag mixing and custom print/packaging. Custom sizes, printing and packaging carry their own project-specific MOQ.
+
+- Samples and approvals. Sample cost, lead time and what must be approved before mass production.
+
+- Production lead time and delivery terms. SealQ typically quotes 15–30 days after sample approval and deposit, depending on quantity and customization. Confirm the schedule for your order.
+
+- Documents, packaging and language. Include manuals, labels and destination-specific documents in the quotation so nothing is assumed.
+
+## What are common supplier verification red flags?
+
+- A specification that changes between the website, chat and quotation.
+
+- No sample available, or a refusal to let you test the actual bag you will sell.
+
+- Certificates or test reports that do not match the model or material being quoted.
+
+- Refusing a pre-shipment inspection or access for a third-party inspector on a bulk order.
+
+- Unverifiable superlatives such as “best”, “only” or “most powerful”, with no test data or document to support them.
+
+- Confusing valve bags with embossed heat-seal bags, or describing a suction-only pump as a heat sealer.
+
+Red flags do not prove a problem, but each one is a question to resolve before paying a deposit.
+
+## What is a simple first-order verification checklist?
+
+- Write down the model, bag format, quantity, packaging and destination.
+
+- Request the exact specification sheet and written quotation.
+
+- Order a sample and test it with your intended valve bags.
+
+- Request the compliance and food-contact documents for the exact model and bag.
+
+- Compare the sample with the specification and approve it in writing.
+
+- Confirm MOQ, customization, sample cost, lead time and delivery terms.
+
+- Agree the inspection plan before mass production.
+
+- Before shipment, check quantity, labels, packaging and the inspection result against the approved sample.
+
+If any item is missing, ask for it before the deposit. A supplier that answers clearly in writing is easier to work with than one that relies on verbal assurances.
+
+## How does SealQ support buyer verification?
+
+We publish the PVS02 specifications, the valved-bag sizes and the standard order starting points on this site. We provide sample units, documentation on request for the relevant model, and can arrange third-party inspection for bulk orders. If you need a specific test or document for your market, tell us in the brief so we can confirm what applies.
+
+## What should you do next?
+
+Send your product mix, target quantity, destination and packaging requirements through our wholesale page . For a private-label project, also describe the branding, box and manual scope. We will reply with the relevant specifications and a written quotation.
+
+### Related reading
+
+- Handheld vacuum sealer wholesale buying guide
+
+- Vacuum sealer certifications explained
+
+- Vacuum sealer MOQ explained: starter sets, bare pumps and valve bags
+
+### Start with a sample and a written specification
+
+Tell us the model, quantity, destination and documents you need. We will confirm the scope in writing.
+
+## Frequently Asked Questions
+
+**Q:** How do I verify a vacuum sealer supplier before my first order?
+
+Request the exact model specification, a written quotation with MOQ and terms, sample units and the compliance documents for the production model. Test the sample with your intended valve bags and agree any pre-shipment inspection before paying a deposit.
+
+**Q:** What documents should I ask a vacuum sealer supplier for?
+
+Ask for the model specification sheet, the applicable CE, RoHS and FCC documentation for the exact production model, and food-contact documents for the specific bag material. For a bulk order, also confirm the inspection records and any destination-specific documents.
+
+**Q:** How long do SealQ samples and production take?
+
+Standard sample lead time is about 7 days. Production is typically 15–30 days after sample approval and deposit, depending on quantity and customization. Confirm the schedule for your exact order in the written quotation.
+
+**Q:** Can I arrange a third-party inspection for a bulk order?
+
+Yes. Third-party inspection can be arranged for bulk orders. Agree the inspection scope, timing and acceptance criteria in advance.
+
+**Q:** What should I check on a PVS02 sample?
+
+Check that the pump matches the specification (up to −60 kPa, 1200 mAh, 80–100 cycles per charge, under 60 dB, 210 g bare weight), test valve-bag fit, confirm automatic shut-off and box contents, and review the documents for your destination.
+
+**Q:** Is a certificate alone enough to approve a supplier?
+
+No. A document should match the exact model, material and scope you are buying. Combine the paperwork with a physical sample test, a clear specification and a written quotation before approval.
+
+==============================================================================
 ## PAGE: PVS02 Specs Explained: Suction, Battery and Runtime | SealQ
 URL: https://go.freshlocksealer.com/blog/pvs02-specs-explained
 Type: article
@@ -670,6 +842,8 @@ Review the PVS02 specifications , request a sample through the wholesale page an
 - Handheld vacuum sealer vs heat-bar sealer: which should you stock?
 
 - Handheld vacuum sealer wholesale buying guide
+
+- How to verify a vacuum sealer supplier before your first order
 
 ### Review the PVS02 specification sheet and sample
 
@@ -1969,6 +2143,8 @@ Review actual specifications, request a sample or ask for a wholesale quotation.
 
 - Vacuum sealer MOQ explained: starter sets, bare pumps and valve bags
 
+- How to verify a vacuum sealer supplier before your first order
+
 ## Frequently Asked Questions
 
 **Q:** What MOQ should I expect when buying handheld vacuum sealers wholesale?
@@ -2342,6 +2518,8 @@ Review actual specifications, request a sample or ask for a wholesale quotation.
 - Handheld vacuum sealer wholesale buying guide
 
 - Valve vacuum sealer bags wholesale: what to specify before you order
+
+- How to verify a vacuum sealer supplier before your first order
 
 ## Frequently Asked Questions
 
