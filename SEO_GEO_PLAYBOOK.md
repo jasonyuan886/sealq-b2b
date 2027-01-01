@@ -203,7 +203,7 @@ Verified on 2026-12-26 after Round 4 build (before push, local QA):
 | 12-30 ✅ (2026-12-29 发) | `mason-jar-vacuum-sealing-86mm-70mm-lids` | How do 86/70 mm mason-jar vacuum lids work in a B2B kit? |
 | 12-31 ✅ (2026-12-30 发) | `pvs02-specs-explained` | What do −60 kPa, 1200 mAh and 80–100 cycles mean for buyers? |
 | 01-01 ✅ (2026-12-31 发) | `how-to-verify-vacuum-sealer-supplier` | How do I verify a vacuum sealer supplier before my first order? |
-| 01-02 | `handheld-vs-chamber-vacuum-sealer-small-deli` | Handheld, chamber or heat-bar: what fits a small deli or meal-prep business? |
+| 01-02 ✅ (2027-01-01 发) | `handheld-vs-chamber-vacuum-sealer-small-deli` | Handheld, chamber or heat-bar: what fits a small deli or meal-prep business? |
 | 01-03 | `private-label-vacuum-sealer-starter-kit` | What goes into a retail-ready private-label vacuum sealer starter kit? |
 | 01-04 | `reusable-valve-bag-care-and-fill-limits` | How should customers clean, reuse and fill a valve bag? |
 | 01-05 | `sous-vide-vacuum-bag-temperature-ratings` | Are valve bags suitable for sous vide? What must be confirmed first? |
@@ -238,3 +238,4 @@ Re-evaluate the priority list when GSC query data becomes available.
 - 2026-12-29 — mason-jar-vacuum-sealing-86mm-70mm-lids — published (calendar 12-30 early); scheduled daily GEO run. Core question: how 86/70 mm mason jar lids fit a B2B kit.
 - 2026-12-30 — pvs02-specs-explained — published (calendar 12-31 early); scheduled daily GEO run. Core question: what −60 kPa, 1200 mAh, 80–100 cycles and other specs mean.
 - 2026-12-31 — how-to-verify-vacuum-sealer-supplier — published (calendar 01-01 early); scheduled daily GEO run. Core question: how to verify a vacuum sealer supplier before the first order.
+- 2027-01-01 — handheld-vs-chamber-vacuum-sealer-small-deli — published (calendar 01-02 early); scheduled daily GEO run. Core question: handheld, chamber or heat-bar for a small deli or meal-prep business.
