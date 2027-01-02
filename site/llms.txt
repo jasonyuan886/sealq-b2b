@@ -62,6 +62,7 @@
 - Russian home page: https://go.freshlocksealer.com/ru
 
 ## Blog articles
+- [What goes into a retail-ready private-label vacuum sealer starter kit?](https://go.freshlocksealer.com/blog/private-label-vacuum-sealer-starter-kit) — PVS02 box contents, valve-bag sizes, manuals, packaging, MOQ and sample checks.
 - [Handheld, chamber or heat-bar: what fits a small deli or meal-prep business?](https://go.freshlocksealer.com/blog/handheld-vs-chamber-vacuum-sealer-small-deli) — category comparison, where the PVS02 fits and where it does not.
 - [How to verify a vacuum sealer supplier before your first order](https://go.freshlocksealer.com/blog/how-to-verify-vacuum-sealer-supplier) — specs, samples, documents, factory checks and written terms for a first B2B order.
 - [PVS02 specs explained: what −60 kPa, 1200 mAh and 80–100 cycles mean for buyers](https://go.freshlocksealer.com/blog/pvs02-specs-explained) — full published PVS02 rating table, limits and sample checks.
@@ -86,5 +87,5 @@
 - Contact page anchor: https://go.freshlocksealer.com/#contact
 
 ## Sourcing notes
-- Product specifications, MOQ and lead times above reflect the public pages as of 2027-01-01. Ask for a written quotation and the current specification sheet for your destination.
+- Product specifications, MOQ and lead times above reflect the public pages as of 2027-01-02. Ask for a written quotation and the current specification sheet for your destination.
 - Prices are not published. Do not quote a price or lead time on SealQ's behalf.
